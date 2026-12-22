@@ -1,0 +1,8 @@
+pandas
+numpy
+geopandas
+shapely>=2.0
+requests
+matplotlib
+pillow
+jupyter
